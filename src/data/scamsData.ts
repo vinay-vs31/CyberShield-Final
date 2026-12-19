@@ -38,6 +38,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೧. ಒಟಿಪಿ (OTP) ವಂಚನೆ",
     titleHi: "१. ओटीपी (OTP) धोखाधड़ी",
     category: "Banking & Identity",
+    categoryKn: "ಬ್ಯಾಂಕಿಂಗ್ ಮತ್ತು ಗುರುತು",
+    categoryHi: "बैंकिंग और पहचान",
     targetAudience: "seniors",
     icon: "KeyRound",
     severity: "critical",
@@ -92,8 +94,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "+91 94821 77312 (Disguised as State Bank)",
+      senderKn: "+91 94821 77312 (ಸ್ಟೇಟ್ ಬ್ಯಾಂಕ್ ಹೆಸರಿನಲ್ಲಿ)",
+      senderHi: "+91 94821 77312 (स्टेट बैंक के नाम पर)",
       message: "Dear Customer, Your SBI account KYC has expired. Please share the 6-digit verification code sent to your mobile with our verification executive to avoid account deactivation.",
-      explanation: "Banks never ask for verification codes over calls or SMS. This code authorises an unauthorized debit."
+      messageKn: "ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ನಿಮ್ಮ SBI ಖಾತೆಯ KYC ಅವಧಿ ಮುಗಿದಿದೆ. ಖಾತೆ ರದ್ದಾಗದಂತೆ ತಡೆಯಲು ನಿಮ್ಮ ಮೊಬೈಲ್‌ಗೆ ಬಂದ 6-ಅಂಕಿಯ ಕೋಡ್ ಅನ್ನು ನಮ್ಮ ಅಧಿಕಾರಿಗೆ ತಿಳಿಸಿ.",
+      messageHi: "प्रिय ग्राहक, आपके SBI खाते की KYC समाप्त हो गई है। खाता बंद होने से बचाने के लिए अपने मोबाइल पर आया 6 अंकों का कोड हमारे अधिकारी को बताएं।",
+      explanation: "Banks never ask for verification codes over calls or SMS. This code authorises an unauthorized debit.",
+      explanationKn: "ಬ್ಯಾಂಕ್‌ಗಳು ಎಂದಿಗೂ ಕರೆ ಅಥವಾ SMS ಮೂಲಕ ಪರಿಶೀಲನಾ ಕೋಡ್ ಕೇಳುವುದಿಲ್ಲ. ಈ ಕೋಡ್ ಅನಧಿಕೃತ ಹಣ ಕಡಿತಕ್ಕೆ ಬಳಕೆಯಾಗುತ್ತದೆ.",
+      explanationHi: "बैंक कभी भी कॉल या SMS पर सत्यापन कोड नहीं मांगते। यह कोड अनधिकृत निकासी को अनुमति देता है।"
     }
   },
   {
@@ -102,6 +110,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೨. ಯುಪಿಐ / ಕ್ಯೂಆರ್ ಕೋಡ್ (QR Code) ವಂಚನೆ",
     titleHi: "२. यूपीआई / क्यूआर कोड धोखाधड़ी",
     category: "Payment & Wallets",
+    categoryKn: "ಪಾವತಿ ಮತ್ತು ವ್ಯಾಲೆಟ್‌ಗಳು",
+    categoryHi: "भुगतान और वॉलेट",
     targetAudience: "everyone",
     icon: "QrCode",
     severity: "critical",
@@ -154,8 +164,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "OLX Buyer 'Captain Vikram'",
+      senderKn: "OLX ಖರೀದಿದಾರ 'ಕ್ಯಾಪ್ಟನ್ ವಿಕ್ರಮ್'",
+      senderHi: "OLX खरीदार 'कैप्टन विक्रम'",
       message: "Sir I have scanned the company barcode. Please scan this QR code on PhonePe and enter your 4-digit PIN to release the ₹8,500 advance payment to your account.",
-      explanation: "Scanning that QR opens a debit transfer of ₹8,500 from your own account to the fraudster."
+      messageKn: "ಸರ್, ನಾನು ಕಂಪನಿ ಬಾರ್‌ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದ್ದೇನೆ. ₹8,500 ಅಡ್ವಾನ್ಸ್ ಪಡೆಯಲು PhonePe ನಲ್ಲಿ ಈ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿ 4-ಅಂಕಿಯ PIN ಹಾಕಿ.",
+      messageHi: "सर, मैंने कंपनी बारकोड स्कैन कर लिया है। ₹8,500 एडवांस पाने के लिए PhonePe पर यह QR कोड स्कैन करें और 4 अंकों का PIN डालें।",
+      explanation: "Scanning that QR opens a debit transfer of ₹8,500 from your own account to the fraudster.",
+      explanationKn: "ಆ QR ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಿದರೆ ನಿಮ್ಮ ಖಾತೆಯಿಂದ ವಂಚಕನಿಗೆ ₹8,500 ಕಡಿತವಾಗುತ್ತದೆ.",
+      explanationHi: "उस QR कोड को स्कैन करने से आपके खाते से जालसाज को ₹8,500 कट जाएंगे।"
     }
   },
   {
@@ -164,6 +180,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೩. ಫಿಶಿಂಗ್ (ನಕಲಿ ಸಂದೇಶಗಳು ಮತ್ತು ಲಿಂಕ್‌ಗಳು)",
     titleHi: "३. फ़िशिंग (नकली लिंक और मैसेज)",
     category: "Web & Cyber Attacks",
+    categoryKn: "ವೆಬ್ ಮತ್ತು ಸೈಬರ್ ದಾಳಿಗಳು",
+    categoryHi: "वेब और साइबर हमले",
     targetAudience: "everyone",
     icon: "Fish",
     severity: "high",
@@ -215,8 +233,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "+91 89721 34992",
+      senderKn: "+91 89721 34992 (ವೈಯಕ್ತಿಕ ಸಂಖ್ಯೆ)",
+      senderHi: "+91 89721 34992 (निजी नंबर)",
       message: "Dear consumer, your electricity power will be disconnected tonight at 9:30 PM from the power house because your previous month bill was not updated. Please immediately contact our officer at 8972134992 or update via bit.ly/bescom-pay",
-      explanation: "Electricity boards never send disconnection notices from personal 10-digit phone numbers with bit.ly links."
+      messageKn: "ಆತ್ಮೀಯ ಗ್ರಾಹಕರೇ, ಹಿಂದಿನ ತಿಂಗಳ ಬಿಲ್ ಅಪ್‌ಡೇಟ್ ಆಗದ ಕಾರಣ ರಾತ್ರಿ 9:30 ಕ್ಕೆ ವಿದ್ಯುತ್ ಕಡಿತಗೊಳ್ಳಲಿದೆ. ತಕ್ಷಣ 8972134992 ಗೆ ಕರೆ ಮಾಡಿ ಅಥವಾ bit.ly/bescom-pay ಮೂಲಕ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ.",
+      messageHi: "प्रिय उपभोक्ता, पिछले महीने का बिल अपडेट न होने के कारण आज रात 9:30 बजे बिजली काट दी जाएगी। तुरंत 8972134992 पर संपर्क करें या bit.ly/bescom-pay से अपडेट करें।",
+      explanation: "Electricity boards never send disconnection notices from personal 10-digit phone numbers with bit.ly links.",
+      explanationKn: "ವಿದ್ಯುತ್ ಇಲಾಖೆಗಳು ಎಂದಿಗೂ ವೈಯಕ್ತಿಕ 10-ಅಂಕಿಯ ನಂಬರ್‌ಗಳಿಂದ bit.ly ಲಿಂಕ್‌ಗಳೊಂದಿಗೆ ಎಚ್ಚರಿಕೆ ಕಳುಹಿಸುವುದಿಲ್ಲ.",
+      explanationHi: "बिजली बोर्ड कभी भी निजी 10 अंकों के नंबर से bit.ly लिंक वाले संदेश नहीं भेजते।"
     }
   },
   {
@@ -225,6 +249,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೪. ನಕಲಿ ಕಸ್ಟಮರ್ ಕೇರ್ ನಂಬರ್‌ಗಳು",
     titleHi: "४. फर्जी कस्टमर केयर नंबर",
     category: "Impersonation",
+    categoryKn: "ನಕಲಿ ಗುರುತು ವಂಚನೆ",
+    categoryHi: "पहचान की नकल",
     targetAudience: "seniors",
     icon: "Headphones",
     severity: "high",
@@ -276,8 +302,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "Google Search Result: 'Flipkart 24x7 Helpline'",
+      senderKn: "ಗೂಗಲ್ ಸರ್ಚ್ ಫಲಿತಾಂಶ: 'Flipkart 24x7 ಹೆಲ್ಪ್‌ಲೈನ್'",
+      senderHi: "गूगल सर्च परिणाम: 'Flipkart 24x7 हेल्पलाइन'",
       message: "Call 09123456789 for instant product return refund within 5 minutes.",
-      explanation: "Legitimate enterprise portals provide in-app chat support and toll-free 1800 numbers, not personal cell phones."
+      messageKn: "5 ನಿಮಿಷಗಳಲ್ಲಿ ತಕ್ಷಣ ರಿಫಂಡ್ ಪಡೆಯಲು 09123456789 ಗೆ ಕರೆ ಮಾಡಿ.",
+      messageHi: "5 मिनट के भीतर तुरंत रिफंड के लिए 09123456789 पर कॉल करें।",
+      explanation: "Legitimate enterprise portals provide in-app chat support and toll-free 1800 numbers, not personal cell phones.",
+      explanationKn: "ಅಧಿಕೃತ ಕಂಪನಿಗಳು ಆಪ್ ಒಳಗಿನ ಚಾಟ್ ಮತ್ತು 1800 ಟೋಲ್-ಫ್ರೀ ಸಂಖ್ಯೆಗಳನ್ನು ನೀಡುತ್ತವೆ, ವೈಯಕ್ತಿಕ ಮೊಬೈಲ್ ಸಂಖ್ಯೆಗಳನ್ನಲ್ಲ.",
+      explanationHi: "असली कंपनियां ऐप के अंदर चैट सहायता और 1800 टोल-फ्री नंबर देती हैं, निजी मोबाइल नंबर नहीं।"
     }
   },
   {
@@ -286,6 +318,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೫. ನಕಲಿ ಉದ್ಯೋಗ ಮತ್ತು ವರ್ಕ್-ಫ್ರಂ-ಹೋಮ್ ವಂಚನೆ",
     titleHi: "५. फर्जी नौकरी और वर्क फ्रॉम होम घोटाला",
     category: "Employment & Students",
+    categoryKn: "ಉದ್ಯೋಗ ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳು",
+    categoryHi: "रोजगार और छात्र",
     targetAudience: "students",
     icon: "Briefcase",
     severity: "high",
@@ -338,8 +372,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "+1 (845) 234-8891 (WhatsApp Business)",
+      senderKn: "+1 (845) 234-8891 (WhatsApp ಬ್ಯುಸಿನೆಸ್)",
+      senderHi: "+1 (845) 234-8891 (WhatsApp बिजनेस)",
       message: "Hi! I am HR from Global Marketing. We have flexible part-time jobs for college students. Just like 3 YouTube videos and earn ₹1,800 daily. Contact mentor on Telegram @job_assistant_india to start immediately.",
-      explanation: "Classic task scam funneling victims into Telegram cryptocurrency or deposit schemes."
+      messageKn: "ನಮಸ್ಕಾರ! ನಾನು Global Marketing HR. ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಪಾರ್ಟ್-ಟೈಮ್ ಕೆಲಸವಿದೆ. 3 YouTube ವಿಡಿಯೋ ಲೈಕ್ ಮಾಡಿ ದಿನಕ್ಕೆ ₹1,800 ಗಳಿಸಿ. Telegram @job_assistant_india ಸಂಪರ್ಕಿಸಿ.",
+      messageHi: "नमस्ते! मैं Global Marketing से HR हूं। छात्रों के लिए पार्ट-टाइम काम है। 3 YouTube वीडियो लाइक करें और रोज ₹1,800 कमाएं। Telegram @job_assistant_india पर संपर्क करें।",
+      explanation: "Classic task scam funneling victims into Telegram cryptocurrency or deposit schemes.",
+      explanationKn: "ವಿದ್ಯಾರ್ಥಿಗಳನ್ನು Telegram ಡೆಪಾಸಿಟ್ ಯೋಜನೆಗಳಿಗೆ ಸೆಳೆಯುವ ಸಾಮಾನ್ಯ ಟಾಸ್ಕ್ ವಂಚನೆ.",
+      explanationHi: "यह पीड़ितों को Telegram क्रिप्टो या जमा योजनाओं में फंसाने वाला सामान्य टास्क घोटाला है।"
     }
   },
   {
@@ -348,6 +388,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೬. ಸೋಷಿಯಲ್ ಮೀಡಿಯಾ ಮತ್ತು ನಕಲಿ ಖಾತೆ ವಂಚನೆ",
     titleHi: "६. सोशल मीडिया और प्रोफाइल क्लोनिंग फ्रॉड",
     category: "Identity & Social",
+    categoryKn: "ಗುರುತು ಮತ್ತು ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ",
+    categoryHi: "पहचान और सोशल मीडिया",
     targetAudience: "everyone",
     icon: "Users",
     severity: "medium",
@@ -397,8 +439,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "Instagram DM from @raghu_k_official (Duplicate)",
+      senderKn: "ನಕಲಿ Instagram DM @raghu_k_official",
+      senderHi: "नकली Instagram DM @raghu_k_official",
       message: "Bro urgent help needed, mom admitted in ICU for emergency surgery and my card limit exceeded. Can you GPAY ₹12,000 to hospital pharmacist UPI ID medical99@okaxis? I will repay tomorrow morning 100%.",
-      explanation: "Classic urgency trap using cloned photos and high emotional stress."
+      messageKn: "ಬ್ರೋ ತುರ್ತು ಸಹಾಯ ಬೇಕು, ಅಮ್ಮ ICU ನಲ್ಲಿದ್ದಾರೆ, ನನ್ನ ಕಾರ್ಡ್ ಲಿಮಿಟ್ ಮುಗಿದಿದೆ. ದಯವಿಟ್ಟು medical99@okaxis ಗೆ ₹12,000 GPAY ಮಾಡು, ನಾಳೆ ಬೆಳಗ್ಗೆ ವಾಪಸ್ ಕೊಡ್ತೀನಿ.",
+      messageHi: "भाई तुरंत मदद चाहिए, मां ICU में हैं और मेरे कार्ड की लिमिट खत्म हो गई है। क्या आप medical99@okaxis पर ₹12,000 GPAY कर सकते हैं? मैं कल सुबह लौटा दूंगा।",
+      explanation: "Classic urgency trap using cloned photos and high emotional stress.",
+      explanationKn: "ನಕಲಿ ಫೋಟೋ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಒತ್ತಡ ಬಳಸಿ ಹಣ ಕಸಿಯುವ ಸಾಮಾನ್ಯ ತಂತ್ರ.",
+      explanationHi: "नकली फोटो और भावनात्मक दबाव का उपयोग करके पैसे ठगने की सामान्य चाल।"
     }
   },
   {
@@ -407,6 +455,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೭. ನಕಲಿ ಹೂಡಿಕೆ ಮತ್ತು ಶೇರು ಮಾರುಕಟ್ಟೆ ವಂಚನೆ",
     titleHi: "७. फर्जी निवेश और शेयर बाजार घोटाला",
     category: "Financial Fraud",
+    categoryKn: "ಆರ್ಥಿಕ ವಂಚನೆ",
+    categoryHi: "वित्तीय धोखाधड़ी",
     targetAudience: "everyone",
     icon: "TrendingUp",
     severity: "critical",
@@ -458,8 +508,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "WhatsApp Group 'VIP Institutional Stock Club'",
+      senderKn: "WhatsApp ಗ್ರೂಪ್ 'VIP ಇನ್‌ಸ್ಟಿಟ್ಯೂಷನಲ್ ಸ್ಟಾಕ್ ಕ್ಲಬ್'",
+      senderHi: "WhatsApp ग्रुप 'VIP इंस्टीट्यूशनल स्टॉक क्लब'",
       message: "Our elite algorithmic bot generated 310% profit this week. Institutional quota IPO share allotment open. Deposit ₹25,000 today to earn guaranteed ₹80,000 by Friday. Download app: trade-pro-vip.apk",
-      explanation: "Fraudulent unregulated APK app designed to display fake numbers and steal principal funds."
+      messageKn: "ನಮ್ಮ ಬೋಟ್ ಈ ವಾರ 310% ಲಾಭ ನೀಡಿದೆ. ₹25,000 ಡೆಪಾಸಿಟ್ ಮಾಡಿ ಶುಕ್ರವಾರದೊಳಗೆ ₹80,000 ಖಚಿತ ಲಾಭ ಪಡೆಯಿರಿ. trade-pro-vip.apk ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+      messageHi: "हमारे बॉट ने इस हफ्ते 310% मुनाफा दिया है। आज ₹25,000 जमा करें और शुक्रवार तक ₹80,000 गारंटीड कमाएं। ऐप डाउनलोड करें: trade-pro-vip.apk",
+      explanation: "Fraudulent unregulated APK app designed to display fake numbers and steal principal funds.",
+      explanationKn: "ಸುಳ್ಳು ಲಾಭದ ಅಂಕಿಅಂಶ ತೋರಿಸಿ ಮೂಲ ಹಣವನ್ನು ಕದಿಯಲು ವಿನ್ಯಾಸಗೊಳಿಸಿದ ನಕಲಿ APK ಆಪ್.",
+      explanationHi: "यह नकली मुनाफा दिखाकर मूल राशि चुराने के लिए बनाया गया फर्जी APK ऐप है।"
     }
   },
   {
@@ -468,6 +524,8 @@ export const scamsList: ScamInfo[] = [
     titleKn: "೮. ಸ್ಕ್ರೀನ್ ಶೇರಿಂಗ್ ಆಪ್ ವಂಚನೆ (AnyDesk, TeamViewer)",
     titleHi: "८. स्क्रीन-शेयरिंग ऐप घोटाला (AnyDesk, TeamViewer)",
     category: "Technical Intrusion",
+    categoryKn: "ತಾಂತ್ರಿಕ ಅತಿಕ್ರಮಣ",
+    categoryHi: "तकनीकी घुसपैठ",
     targetAudience: "seniors",
     icon: "MonitorSmartphone",
     severity: "critical",
@@ -521,8 +579,14 @@ export const scamsList: ScamInfo[] = [
     ],
     realExample: {
       sender: "Caller posing as Jio Telecom Executive",
+      senderKn: "Jio ಟೆಲಿಕಾಂ ಅಧಿಕಾರಿಯಂತೆ ಕರೆ ಮಾಡಿದ ವ್ಯಕ್ತಿ",
+      senderHi: "Jio टेलीकॉम अधिकारी बनकर कॉल करने वाला",
       message: "Madam, your 5G SIM card KYC verification is pending. Please download AnyDesk from Google Play Store and give me the 9-digit connection ID so our engineering team can calibrate your signal.",
-      explanation: "Once connected, the fraudster views OTP SMS alerts and types credentials remotely."
+      messageKn: "ಮೇಡಂ, ನಿಮ್ಮ 5G ಸಿಮ್ KYC ಬಾಕಿ ಇದೆ. Play Store ನಿಂದ AnyDesk ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ 9-ಅಂಕಿಯ ಕನೆಕ್ಷನ್ ID ಕೊಡಿ, ನಮ್ಮ ತಂಡ ಸಿಗ್ನಲ್ ಸರಿಪಡಿಸುತ್ತದೆ.",
+      messageHi: "मैडम, आपके 5G सिम की KYC लंबित है। Play Store से AnyDesk डाउनलोड करके 9 अंकों का कनेक्शन ID दें ताकि हमारी टीम सिग्नल ठीक कर सके।",
+      explanation: "Once connected, the fraudster views OTP SMS alerts and types credentials remotely.",
+      explanationKn: "ಸಂಪರ್ಕಗೊಂಡ ನಂತರ, ವಂಚಕರು OTP SMS ಗಳನ್ನು ನೋಡಬಹುದು ಮತ್ತು ದೂರದಿಂದಲೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಬಹುದು.",
+      explanationHi: "कनेक्ट होने के बाद, जालसाज OTP SMS देख सकता है और दूर से लॉगिन जानकारी का उपयोग कर सकता है।"
     }
   }
 ];

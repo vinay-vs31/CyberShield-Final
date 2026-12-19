@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Shield, Search, BookOpen, Award, PhoneCall, Key, Users, Menu, X, Volume2, Globe, HeartHandshake } from 'lucide-react';
 import { Language } from '../types';
-import { getTranslation } from '../data/translations';
+import { getTranslation, pickLang } from '../data/translations';
 
 interface NavbarProps {
   currentTab: string;
@@ -46,11 +46,16 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center gap-3">
           <span className="flex items-center gap-1.5 text-amber-400 font-bold">
             <PhoneCall className="w-3.5 h-3.5" />
-            National Cybercrime Helpline: 1930 (Toll Free)
+            {pickLang(
+              lang,
+              'National Cybercrime Helpline: 1930 (Toll Free)',
+              'ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ: 1930 (ಉಚಿತ)',
+              'राष्ट्रीय साइबर अपराध हेल्पलाइन: 1930 (निःशुल्क)'
+            )}
           </span>
           <span className="hidden md:inline text-slate-400">|</span>
           <span className="hidden md:inline text-slate-300">
-            {lang === 'kn' ? 'ಗೋಲ್ಡನ್ ಅವರ್: ೨ ಗಂಟೆಯೊಳಗೆ ದೂರು ನೀಡಿ' : 'Golden Hour: Report within 2 hours to freeze stolen funds'}
+            {t.goldenHourBanner}
           </span>
         </div>
 
@@ -65,7 +70,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             }`}
           >
             <span>👴</span>
-            <span>{seniorMode ? 'Senior Mode ON' : 'Senior Mode'}</span>
+            <span>
+              {seniorMode
+                ? pickLang(lang, 'Senior Mode ON', 'ಹಿರಿಯರ ಮೋಡ್ ಆನ್', 'वरिष्ठ मोड चालू')
+                : pickLang(lang, 'Senior Mode', 'ಹಿರಿಯರ ಮೋಡ್', 'वरिष्ठ मोड')}
+            </span>
           </button>
 
           {/* Language Selector */}

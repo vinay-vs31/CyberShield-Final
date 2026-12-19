@@ -12,6 +12,7 @@ import {
   Volume2,
 } from 'lucide-react';
 import { DailyScamAlertData, Language } from '../types';
+import { getTranslation, pickLang } from '../data/translations';
 import { speakText } from '../utils/tts';
 
 interface DailyScamAlertProps {
@@ -21,24 +22,24 @@ interface DailyScamAlertProps {
   onOpenSos: () => void;
 }
 
-function getSeverityMeta(severity: DailyScamAlertData['severity']) {
+function getSeverityMeta(severity: DailyScamAlertData['severity'], lang: Language) {
   switch (severity) {
     case 'CRITICAL':
       return {
-        label: 'Critical Threat',
+        label: pickLang(lang, 'Critical Threat', 'ತೀವ್ರ ಬೆದರಿಕೆ', 'गंभीर खतरा'),
         badgeClass: 'bg-red-50 text-red-700 border-red-200',
         icon: AlertOctagon,
       };
     case 'HIGH':
       return {
-        label: 'High Alert',
+        label: pickLang(lang, 'High Alert', 'ಹೆಚ್ಚಿನ ಎಚ್ಚರಿಕೆ', 'उच्च अलर्ट'),
         badgeClass: 'bg-amber-50 text-amber-800 border-amber-200',
         icon: ShieldAlert,
       };
     case 'ADVISORY':
     default:
       return {
-        label: 'Cyber Advisory',
+        label: pickLang(lang, 'Cyber Advisory', 'ಸೈಬರ್ ಸಲಹೆ', 'साइबर सलाह'),
         badgeClass: 'bg-blue-50 text-blue-700 border-blue-200',
         icon: AlertTriangle,
       };
@@ -55,6 +56,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
   const [loading, setLoading] = useState<boolean>(true);
   const [refreshing, setRefreshing] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const t = getTranslation(lang);
 
   const loadAlert = useCallback(
     async (forceRefresh = false) => {
@@ -74,7 +76,13 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
 
         if (!response.ok) {
           throw new Error(
-            payload?.error || 'Could not load today’s trending scam alert.'
+            payload?.error ||
+              pickLang(
+                lang,
+                'Could not load the daily scam awareness alert.',
+                'ದೈನಂದಿನ ಸೈಬರ್ ವಂಚನೆ ಜಾಗೃತಿ ಎಚ್ಚರಿಕೆಯನ್ನು ಲೋಡ್ ಮಾಡಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.',
+                'दैनिक साइबर धोखाधड़ी जागरूकता अलर्ट लोड नहीं हो सका।'
+              )
           );
         }
 
@@ -83,7 +91,12 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
         const msg =
           err instanceof Error
             ? err.message
-            : 'Unable to fetch the daily cyber threat alert.';
+            : pickLang(
+                lang,
+                'Unable to fetch the daily cyber safety awareness alert.',
+                'ದೈನಂದಿನ ಸೈಬರ್ ಸುರಕ್ಷತಾ ಜಾಗೃತಿ ಎಚ್ಚರಿಕೆಯನ್ನು ಪಡೆಯಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ.',
+                'दैनिक साइबर सुरक्षा जागरूकता अलर्ट प्राप्त करने में असमर्थ।'
+              );
         setErrorMsg(msg);
       } finally {
         setLoading(false);
@@ -97,12 +110,12 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
     loadAlert(false);
   }, [loadAlert]);
 
-  const sectionLabel =
-    lang === 'kn'
-      ? 'ದೈನಂದಿನ ಸೈಬರ್ ವಂಚನೆ ಎಚ್ಚರಿಕೆ'
-      : lang === 'hi'
-      ? 'दैनिक साइबर धोखाधड़ी अलर्ट'
-      : 'Daily Scam Alert';
+  const sectionLabel = pickLang(
+    lang,
+    'Daily Scam Alert',
+    'ದೈನಂದಿನ ಸೈಬರ್ ವಂಚನೆ ಎಚ್ಚರಿಕೆ',
+    'दैनिक साइबर धोखाधड़ी अलर्ट'
+  );
 
   if (loading) {
     return (
@@ -139,10 +152,18 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
           </div>
           <div className="space-y-1">
             <h3 className="text-base font-extrabold text-slate-900">
-              {sectionLabel} Unavailable
+              {pickLang(
+                lang,
+                'Daily Scam Alert Unavailable',
+                'ದೈನಂದಿನ ವಂಚನೆ ಎಚ್ಚರಿಕೆ ಲಭ್ಯವಿಲ್ಲ',
+                'दैनिक स्कैम अलर्ट उपलब्ध नहीं है'
+              )}
             </h3>
             <p className="text-xs text-slate-600 leading-relaxed max-w-xl">
               {errorMsg}
+            </p>
+            <p className="text-[11px] text-slate-500">
+              {t.aiDisclaimer}
             </p>
           </div>
         </div>
@@ -153,7 +174,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
           className="px-4 py-2.5 bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold rounded-xl flex items-center gap-2 whitespace-nowrap shrink-0 self-start sm:self-center cursor-pointer"
         >
           <RefreshCw className="w-3.5 h-3.5" />
-          Retry Alert
+          {pickLang(lang, 'Retry Alert', 'ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ', 'पुनः प्रयास करें')}
         </button>
       </section>
     );
@@ -161,7 +182,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
 
   if (!alertData) return null;
 
-  const meta = getSeverityMeta(alertData.severity);
+  const meta = getSeverityMeta(alertData.severity, lang);
   const SeverityIcon = meta.icon;
 
   return (
@@ -206,14 +227,14 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
             type="button"
             onClick={() =>
               speakText(
-                `${sectionLabel}: ${alertData.threatTitle}. ${alertData.summary}. Warning signs: ${alertData.warningSigns.join('. ')}. How to stay safe: ${alertData.protectionSteps.join('. ')}`,
+                `${sectionLabel}: ${alertData.threatTitle}. ${alertData.summary}. ${pickLang(lang, 'Warning signs', 'ಎಚ್ಚರಿಕೆ ಚಿಹ್ನೆಗಳು', 'चेतावनी संकेत')}: ${alertData.warningSigns.join('. ')}. ${pickLang(lang, 'How to stay safe', 'ಸುರಕ್ಷಿತವಾಗಿರುವುದು ಹೇಗೆ', 'सुरक्षित कैसे रहें')}: ${alertData.protectionSteps.join('. ')}. ${t.aiDisclaimer}`,
                 lang
               )
             }
             className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-xl flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             <Volume2 className="w-3.5 h-3.5 text-blue-600" />
-            Listen Alert
+            {pickLang(lang, 'Listen Alert', 'ಎಚ್ಚರಿಕೆ ಆಲಿಸಿ', 'अलर्ट सुनें')}
           </button>
 
           <button
@@ -223,7 +244,9 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
             className="px-3.5 py-2 bg-slate-100 hover:bg-slate-200 disabled:opacity-60 text-slate-800 text-xs font-bold rounded-xl flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             <RefreshCw className={`w-3.5 h-3.5 ${refreshing ? 'animate-spin' : ''}`} />
-            {refreshing ? 'Updating...' : 'Refresh'}
+            {refreshing
+              ? pickLang(lang, 'Updating...', 'ನವೀಕರಿಸಲಾಗುತ್ತಿದೆ...', 'अपडेट हो रहा है...')
+              : pickLang(lang, 'Refresh', 'ನವೀಕರಿಸಿ', 'रिफ्रेश करें')}
           </button>
         </div>
       </div>
@@ -247,7 +270,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
 
         <div className="bg-slate-50 border border-slate-200 rounded-xl p-4 space-y-1">
           <span className="text-[11px] font-bold text-slate-500 uppercase tracking-wide block">
-            Example Scammer Lure
+            {pickLang(lang, 'Example Scammer Lure', 'ವಂಚಕರ ಉದಾಹರಣೆ ಸಂದೇಶ', 'धोखाधड़ी संदेश का उदाहरण')}
           </span>
           <p
             className={`font-mono text-slate-900 leading-relaxed ${
@@ -264,7 +287,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
         <div className="space-y-3">
           <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
             <AlertTriangle className="w-4 h-4 text-amber-600" />
-            Warning Signs to Watch For
+            {pickLang(lang, 'Warning Signs to Watch For', 'ಗಮನಿಸಬೇಕಾದ ಎಚ್ಚರಿಕೆ ಚಿಹ್ನೆಗಳು', 'ध्यान देने योग्य चेतावनी संकेत')}
           </h4>
           <ul className="space-y-2">
             {alertData.warningSigns.map((sign, idx) => (
@@ -286,7 +309,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
         <div className="space-y-3">
           <h4 className="text-sm font-extrabold text-slate-900 flex items-center gap-2">
             <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-            How to Stay Protected
+            {pickLang(lang, 'How to Stay Protected', 'ಸುರಕ್ಷಿತವಾಗಿರುವುದು ಹೇಗೆ', 'सुरक्षित कैसे रहें')}
           </h4>
           <ul className="space-y-2">
             {alertData.protectionSteps.map((step, idx) => (
@@ -304,12 +327,14 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
         </div>
       </div>
 
-      {/* Grounded Sources & Quick Actions */}
+      {/* Disclaimer & Quick Actions */}
       <div className="pt-4 border-t border-slate-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-slate-500">
-          {alertData.sources.length > 0 ? (
+          {alertData.sources.length > 0 && (
             <>
-              <span className="font-semibold text-slate-700">Sources:</span>
+              <span className="font-semibold text-slate-700">
+                {pickLang(lang, 'Sources:', 'ಮೂಲಗಳು:', 'स्रोत:')}
+              </span>
               {alertData.sources.map((src, idx) => (
                 <a
                   key={idx}
@@ -323,9 +348,8 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
                 </a>
               ))}
             </>
-          ) : (
-            <span>Powered by Gemini AI Cyber Threat Briefing</span>
           )}
+          <span className="text-slate-500 italic">{t.aiDisclaimer}</span>
         </div>
 
         <div className="flex flex-wrap items-center gap-3 shrink-0">
@@ -335,7 +359,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
             className="px-4 py-2 rounded-xl border border-slate-200 hover:bg-slate-50 text-slate-700 text-xs font-bold flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             <PhoneCall className="w-3.5 h-3.5 text-red-600" />
-            1930 SOS Guide
+            {pickLang(lang, '1930 SOS Guide', '1930 SOS ಮಾರ್ಗದರ್ಶಿ', '1930 SOS गाइड')}
           </button>
 
           <button
@@ -344,7 +368,7 @@ export const DailyScamAlert: React.FC<DailyScamAlertProps> = ({
             className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold flex items-center gap-1.5 transition-colors whitespace-nowrap shrink-0 cursor-pointer"
           >
             <ScanSearch className="w-3.5 h-3.5" />
-            Check a Suspicious Message
+            {pickLang(lang, 'Check a Suspicious Message', 'ಅನುಮಾನಾಸ್ಪದ ಸಂದೇಶ ಪರಿಶೀಲಿಸಿ', 'संदिग्ध संदेश जांचें')}
             <ArrowRight className="w-3.5 h-3.5" />
           </button>
         </div>

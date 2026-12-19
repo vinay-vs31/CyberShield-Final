@@ -40,7 +40,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "Golden UPI Rule: You NEVER need to enter a UPI PIN or scan a QR code to receive money. PIN is required strictly for sending money.",
     explanationKn: "ಚಿನ್ನದ ನಿಯಮ: ಹಣ ಪಡೆಯಲು ಯುಪಿಐ ಪಿನ್ ಅಥವಾ ಕ್ಯೂಆರ್ ಕೋಡ್ ಸ್ಕ್ಯಾನ್ ಮಾಡುವ ಅಗತ್ಯವೇ ಇರುವುದಿಲ್ಲ. ಪಿನ್ ಕೇವಲ ಹಣ ಕಳುಹಿಸಲು ಮಾತ್ರ.",
     explanationHi: "स्वर्ण नियम: पैसे प्राप्त करने के लिए कभी भी यूपीआई पिन डालने या क्यूआर स्कैन करने की आवश्यकता नहीं होती।",
-    category: "UPI / QR Safety"
+    category: "UPI / QR Safety",
+    categoryKn: "ಯುಪಿಐ / ಕ್ಯೂಆರ್ ಸುರಕ್ಷತೆ",
+    categoryHi: "यूपीआई / क्यूआर सुरक्षा"
   },
   {
     id: 2,
@@ -81,7 +83,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "Banks and financial institutions explicitly state that their personnel will NEVER ask for an OTP or PIN under any circumstances.",
     explanationKn: "ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಸಿಬ್ಬಂದಿ ನಿಮ್ಮ ಒಟಿಪಿ ಅಥವಾ ಗೌಪ್ಯ ಪಿನ್ ಕೇಳುವ ಹಕ್ಕು ಹೊಂದಿರುವುದಿಲ್ಲ.",
     explanationHi: "बैंक के कर्मचारी कभी भी किसी भी परिस्थिति में ओटीपी नहीं मांगते।",
-    category: "OTP Safety"
+    category: "OTP Safety",
+    categoryKn: "ಒಟಿಪಿ ಸುರಕ್ಷತೆ",
+    categoryHi: "ओटीपी सुरक्षा"
   },
   {
     id: 3,
@@ -122,7 +126,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "This is a massive nationwide phishing scam. Real electricity utility alerts always come from verified government sender IDs and bills should be verified on their official app.",
     explanationKn: "ಇದು ವ್ಯಾಪಕವಾಗಿ ನಡೆಯುತ್ತಿರುವ ನಕಲಿ ವಿದ್ಯುತ್ ಬಿಲ್ ದಂಧೆ. ಅಧಿಕೃತ ಆಪ್‌ನಲ್ಲಿ ಮಾತ್ರ ಬಿಲ್ ಪಾವತಿ ಪರಿಶೀಲಿಸಿ.",
     explanationHi: "यह एक फर्जी संदेश है। हमेशा आधिकारिक बिजली ऐप या बिल रसीद से ही जांच करें।",
-    category: "Phishing SMS"
+    category: "Phishing SMS",
+    categoryKn: "ಫಿಶಿಂಗ್ ಎಸ್ಎಂಎಸ್",
+    categoryHi: "फ़िशिंग एसएमएस"
   },
   {
     id: 4,
@@ -163,7 +169,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "Rule of Thumb: If you have to pay money to get a job, it is NOT a job — it is a scam. Thousands of students lose their semester pocket money to this trick.",
     explanationKn: "ಚಿನ್ನದ ನಿಯಮ: ಕೆಲಸ ಪಡೆಯಲು ನೀವು ಹಣ ಕೊಡಬೇಕೆಂದರೆ ಅದು ಕೆಲಸವಲ್ಲ, ಮೋಸದ ಬಲೆ!",
     explanationHi: "याद रखें: यदि नौकरी पाने के लिए आपको पैसे देने पड़ें, तो वह नौकरी नहीं बल्कि एक घोटाला है।",
-    category: "Student Job Scams"
+    category: "Student Job Scams",
+    categoryKn: "ವಿದ್ಯಾರ್ಥಿ ಉದ್ಯೋಗ ವಂಚನೆ",
+    categoryHi: "छात्र नौकरी घोटाले"
   },
   {
     id: 5,
@@ -204,7 +212,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "Scammers upload fake phone numbers to Google Search summaries and Google Maps pins. Always open the app itself to raise support tickets.",
     explanationKn: "ಗೂಗಲ್ ಸರ್ಚ್‌ನಲ್ಲಿ ವಂಚಕರು ನಕಲಿ ನಂಬರ್‌ಗಳನ್ನು ಹಾಕಿರುತ್ತಾರೆ. ಯಾವಾಗಲೂ ಅಧಿಕೃತ ಆಪ್ ಮೂಲಕವೇ ಸಂಪರ್ಕಿಸಿ.",
     explanationHi: "गूगल सर्च के नंबर अक्सर फर्जी होते हैं। हमेशा ऐप के अंदर दिए गए सपोर्ट से ही संपर्क करें।",
-    category: "Fake Customer Care"
+    category: "Fake Customer Care",
+    categoryKn: "ನಕಲಿ ಕಸ್ಟಮರ್ ಕೇರ್",
+    categoryHi: "नकली कस्टमर केयर"
   },
   {
     id: 6,
@@ -245,7 +255,9 @@ export const quizQuestions: QuizQuestion[] = [
     explanation: "AnyDesk and TeamViewer are remote desktop tools. Giving remote access to a stranger is equivalent to handing them your unlocked phone and wallet.",
     explanationKn: "AnyDesk ಅಥವಾ TeamViewer ಮೂಲಕ ಬೇರೆಯವರು ನಿಮ್ಮ ಫೋನ್ ಅನ್ನು ನಿಯಂತ್ರಿಸಬಹುದು. ಇದನ್ನು ಯಾರಿಗೂ ನೀಡಬಾರದು.",
     explanationHi: "रिमोट स्क्रीन ऐप का कोड देना मतलब अपना खुला हुआ फोन और बैंक खाता किसी अनजान के हवाले करना है।",
-    category: "Screen Sharing Fraud"
+    category: "Screen Sharing Fraud",
+    categoryKn: "ಸ್ಕ್ರೀನ್ ಶೇರಿಂಗ್ ವಂಚನೆ",
+    categoryHi: "स्क्रीन शेयरिंग धोखाधड़ी"
   },
   {
     id: 7,
@@ -283,10 +295,12 @@ export const quizQuestions: QuizQuestion[] = [
         isCorrect: false
       }
     ],
-    explanation: "1930 is the national cyber financial fraud helpline operated by Ministry of Home Affairs (I4C). Calling within the 'Golden Hour' allows police to freeze stolen funds in transit.",
-    explanationKn: "೧೯೩೦ ಭಾರತ ಸರ್ಕಾರದ ಅಧಿಕೃತ ಸೈಬರ್ ಸಹಾಯವಾಣಿಯಾಗಿದೆ. ಮೊದಲ ೨ ಗಂಟೆಗಳ ಒಳಗೆ ಕರೆ ಮಾಡಿದರೆ ಹಣ ಬ್ಲಾಕ್ ಮಾಡಲು ಸಾಧ್ಯ.",
-    explanationHi: "1930 भारत सरकार की राष्ट्रीय साइबर हेल्पलाइन है। 2 घंटे के भीतर कॉल करने पर बैंक खातों में पैसे रोके जा सकते हैं।",
-    category: "Emergency SOS"
+    explanation: "1930 is the national cyber financial fraud helpline operated by the Ministry of Home Affairs (I4C). Reporting immediately improves the chances of freezing and recovering stolen funds, though recovery is not guaranteed. Always report fraud even if more than two hours have passed.",
+    explanationKn: "1930 ಭಾರತ ಸರ್ಕಾರದ ಗೃಹ ಸಚಿವಾಲಯ (I4C) ನಡೆಸುವ ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಸಹಾಯವಾಣಿಯಾಗಿದೆ. ತಕ್ಷಣ ವರದಿ ಮಾಡುವುದರಿಂದ ಹಣವನ್ನು ತಡೆಹಿಡಿಯುವ ಮತ್ತು ಮರಳಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚುತ್ತದೆ, ಆದರೆ ಮರುಪಡೆಯುವಿಕೆ ಖಚಿತವಲ್ಲ. ಎರಡು ಗಂಟೆಗಳ ನಂತರವೂ ದೂರು ನೀಡಬೇಕು.",
+    explanationHi: "1930 गृह मंत्रालय (I4C) द्वारा संचालित राष्ट्रीय साइबर हेल्पलाइन है। तुरंत रिपोर्ट करने से चोरी हुए धन को फ्रीज करने और वापस पाने की संभावना बढ़ती है, लेकिन वसूली की गारंटी नहीं है। दो घंटे से अधिक समय बीत जाने पर भी रिपोर्ट जरूर करें।",
+    category: "Emergency SOS",
+    categoryKn: "ತುರ್ತು ಸಹಾಯ (SOS)",
+    categoryHi: "आपातकालीन सहायता (SOS)"
   },
   {
     id: 8,
@@ -304,9 +318,9 @@ export const quizQuestions: QuizQuestion[] = [
       },
       {
         id: "b",
-        text: "The first 2 hours immediately following the fraud, where reporting to 1930 has the highest chance of freezing the transferred funds across banking layers.",
-        textKn: "ಹಣ ಕಳೆದುಕೊಂಡ ಮೊದಲ ೨ ಗಂಟೆಗಳ ಅವಧಿ. ಈ ಸಮಯದಲ್ಲಿ ೧೯೩೦ ಗೆ ಕರೆ ಮಾಡಿದರೆ ಹಣವು ಮತ್ತೊಂದು ಖಾತೆಗೆ ಹೋಗದಂತೆ ತಡೆಯಲು ಅತಿ ಹೆಚ್ಚು ಸಾಧ್ಯತೆ ಇರುತ್ತದೆ.",
-        textHi: "धोखाधड़ी के तुरंत बाद के पहले 2 घंटे, जब 1930 पर शिकायत करने से पैसे किसी और खाते में जाने से रोके जा सकते हैं।",
+        text: "Reporting cyber fraud immediately by calling 1930 to improve the chances of freezing and recovering stolen funds (recovery is not guaranteed, and you should still report even after 2 hours).",
+        textKn: "ಕಳೆದುಹೋದ ಹಣವನ್ನು ತಡೆಹಿಡಿಯುವ ಮತ್ತು ಮರಳಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆಯನ್ನು ಹೆಚ್ಚಿಸಲು ತಕ್ಷಣವೇ 1930 ಗೆ ಕರೆ ಮಾಡಿ ವರದಿ ಮಾಡುವುದು (ಮರುಪಡೆಯುವಿಕೆ ಖಚಿತವಲ್ಲ, 2 ಗಂಟೆಗಳ ನಂತರವೂ ವರದಿ ಮಾಡಬೇಕು).",
+        textHi: "चोरी हुए धन को फ्रीज करने और वापस पाने की संभावनाओं को बेहतर बनाने के लिए तुरंत 1930 पर कॉल करके रिपोर्ट करना (वसूली की गारंटी नहीं है, और 2 घंटे बाद भी रिपोर्ट करनी चाहिए)।",
         isCorrect: true
       },
       {
@@ -324,9 +338,11 @@ export const quizQuestions: QuizQuestion[] = [
         isCorrect: false
       }
     ],
-    explanation: "Fraudsters move stolen money through 4-5 mule accounts within hours. Calling 1930 within the Golden Hour enables the Citizen Financial Cyber Fraud Reporting System to freeze the ledger nodes instantly.",
-    explanationKn: "ವಂಚಕರು ಹಣವನ್ನು ಬೇರೆ ಬೇರೆ ನಕಲಿ ಖಾತೆಗಳಿಗೆ ವರ್ಗಾಯಿಸುವ ಮುನ್ನ ಮೊದಲ ೨ ಗಂಟೆಯಲ್ಲಿ ೧೯೩೦ ಗೆ ಕರೆ ಮಾಡಿ ತಡೆಹಿಡಿಯಬೇಕು.",
-    explanationHi: "पहले 2 घंटे में शिकायत दर्ज होने पर बैंक नोडल अधिकारियों द्वारा राशि को तुरंत होल्ड पर रख दिया जाता है।",
-    category: "Emergency Response"
+    explanation: "Fraudsters often move stolen money across multiple accounts quickly. Calling 1930 immediately and filing on cybercrime.gov.in improves the chances of freezing funds, though recovery is not guaranteed. Report the incident even if two hours have already passed.",
+    explanationKn: "ವಂಚಕರು ಹಣವನ್ನು ಬೇಗನೆ ಬೇರೆ ಬೇರೆ ಖಾತೆಗಳಿಗೆ ವರ್ಗಾಯಿಸುತ್ತಾರೆ. ತಕ್ಷಣವೇ 1930 ಗೆ ಕರೆ ಮಾಡುವುದು ಮತ್ತು cybercrime.gov.in ನಲ್ಲಿ ದೂರು ನೀಡುವುದು ಹಣ ತಡೆಹಿಡಿಯುವ ಸಾಧ್ಯತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ, ಆದರೆ ಮರುಪಡೆಯುವಿಕೆ ಖಚಿತವಲ್ಲ. ಎರಡು ಗಂಟೆ ಕಳೆದಿದ್ದರೂ ದೂರು ನೀಡಿ.",
+    explanationHi: "जालसाज चोरी किए गए पैसे को तेजी से कई खातों में भेजते हैं। तुरंत 1930 पर कॉल करना और cybercrime.gov.in पर शिकायत दर्ज करना धन को फ्रीज करने की संभावना बढ़ाता है, लेकिन वसूली की गारंटी नहीं होती। दो घंटे बीत जाने के बाद भी रिपोर्ट अवश्य करें।",
+    category: "Emergency Response",
+    categoryKn: "ತುರ್ತು ಪ್ರತಿಕ್ರಿಯೆ",
+    categoryHi: "आपातकालीन प्रतिक्रिया"
   }
 ];

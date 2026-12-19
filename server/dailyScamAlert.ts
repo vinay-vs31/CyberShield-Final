@@ -78,8 +78,8 @@ export async function fetchDailyScamAlert(
   const gemini = getGeminiClient();
   const targetLang = LANGUAGE_LABELS[language] || 'English';
 
-  const prompt = `Generate a timely Daily Scam Alert briefing about a current, trending cyber scam or digital fraud tactic affecting consumers, college students, or senior citizens (such as Digital Arrest extortion calls, UPI QR/Collect traps, fake utility/electricity cutoff SMS, AI voice cloning family emergency scams, fake parcel/customs notices, Telegram prepaid task scams, or malicious banking APKs) for ${todayIso}.
-${forceRefresh ? `Select a distinct trending scam category (variation seed: ${Date.now()}) so the user receives a fresh threat briefing.` : ''}
+  const prompt = `Generate an educational cyber safety awareness briefing about a common, widely reported digital fraud tactic affecting consumers, college students, or senior citizens (such as Digital Arrest extortion calls, UPI QR/Collect traps, fake utility/electricity cutoff SMS, AI voice cloning family emergency scams, fake parcel/customs notices, Telegram prepaid task scams, or malicious banking APKs). Do not present this as verified breaking news or cite fabricated news events. Reference date: ${todayIso}.
+${forceRefresh ? `Select a distinct scam category (variation seed: ${Date.now()}) so the user receives a fresh educational awareness briefing.` : ''}
 
 Write all user-facing fields in ${targetLang}. Keep the summary clear, calm, and accessible for senior citizens and students.`;
 

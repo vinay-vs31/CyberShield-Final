@@ -1,5 +1,11 @@
 import { Language } from '../types';
 
+export const pickLang = (lang: Language, en: string, kn: string, hi: string): string => {
+  if (lang === 'kn') return kn;
+  if (lang === 'hi') return hi;
+  return en;
+};
+
 export const translations = {
   en: {
     appName: "CyberShield",
@@ -25,12 +31,14 @@ export const translations = {
     statHelpline: "1930",
     statHelplineDesc: "National Cybercrime Helpline (Toll-Free 24x7)",
     goldenHourTitle: "The Golden Hour Rule",
-    goldenHourDesc: "Report cyber financial fraud within 2 hours of transaction on 1930 to maximize fund freeze chances.",
+    goldenHourBanner: "Golden Hour: Report cyber fraud immediately by calling 1930 to improve the chances of freezing and recovering stolen funds.",
+    goldenHourDesc: "Golden Hour: Report cyber fraud immediately by calling 1930 to improve the chances of freezing and recovering stolen funds. Recovery is not guaranteed, and you should still report fraud even after two hours.",
+    aiDisclaimer: "AI-generated cyber safety awareness content for educational purposes. Verify information through official government sources.",
     categoriesTitle: "Common Cyber Threats",
     studentsBadge: "High Risk for Students",
     seniorsBadge: "High Risk for Seniors",
     allBadge: "Universal Threat",
-    footerText: "CyberShield — Department of Computer Science & Engineering Mini Project.",
+    footerText: "CyberShield — Department of Computer Science & Engineering Community Project.",
     teamTitle: "Project Team & Developers",
     emergencyHelplineNumber: "1930",
     officialPortal: "https://cybercrime.gov.in"
@@ -59,12 +67,14 @@ export const translations = {
     statHelpline: "1930",
     statHelplineDesc: "ರಾಷ್ಟ್ರೀಯ ಸೈಬರ್ ಅಪರಾಧ ಸಹಾಯವಾಣಿ (ಉಚಿತ 24x7)",
     goldenHourTitle: "ಗೋಲ್ಡನ್ ಅವರ್ ನಿಯಮ",
-    goldenHourDesc: "ಹಣ ಕಳೆದುಕೊಂಡ 2 ಗಂಟೆಗಳ ಒಳಗೆ 1930 ಗೆ ಕರೆ ಮಾಡಿ ದೂರು ನೀಡಿದರೆ ಹಣ ಮರಳಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆ ಹೆಚ್ಚು.",
+    goldenHourBanner: "ಗೋಲ್ಡನ್ ಅವರ್: ಕಳೆದುಹೋದ ಹಣವನ್ನು ತಡೆಹಿಡಿಯುವ ಮತ್ತು ಮರಳಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆಗಳನ್ನು ಹೆಚ್ಚಿಸಲು ತಕ್ಷಣವೇ 1930 ಗೆ ಕರೆ ಮಾಡಿ ಸೈಬರ್ ವಂಚನೆಯನ್ನು ವರದಿ ಮಾಡಿ.",
+    goldenHourDesc: "ಗೋಲ್ಡನ್ ಅವರ್: ಕಳೆದುಹೋದ ಹಣವನ್ನು ತಡೆಹಿಡಿಯುವ ಮತ್ತು ಮರಳಿ ಪಡೆಯುವ ಸಾಧ್ಯತೆಗಳನ್ನು ಹೆಚ್ಚಿಸಲು ತಕ್ಷಣವೇ 1930 ಗೆ ಕರೆ ಮಾಡಿ ಸೈಬರ್ ವಂಚನೆಯನ್ನು ವರದಿ ಮಾಡಿ. ಹಣ ಮರಳಿ ಸಿಗುವುದು ಖಚಿತವಲ್ಲ, ಹಾಗೂ ಎರಡು ಗಂಟೆಗಳ ನಂತರವೂ ದೂರು ನೀಡುವುದು ಅವಶ್ಯಕ.",
+    aiDisclaimer: "ಶೈಕ್ಷಣಿಕ ಉದ್ದೇಶಗಳಿಗಾಗಿ AI-ರಚಿತ ಸೈಬರ್ ಸುರಕ್ಷತಾ ಜಾಗೃತಿ ಮಾಹಿತಿ. ಅಧಿಕೃತ ಸರ್ಕಾರಿ ಮೂಲಗಳ ಮೂಲಕ ಮಾಹಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ.",
     categoriesTitle: "ಪ್ರಮುಖ ಸೈಬರ್ ಬೆದರಿಕೆಗಳು",
     studentsBadge: "ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಎಚ್ಚರಿಕೆ",
     seniorsBadge: "ಹಿರಿಯರಿಗೆ ಎಚ್ಚರಿಕೆ",
     allBadge: "ಎಲ್ಲರಿಗೂ ಎಚ್ಚರಿಕೆ",
-    footerText: "ಸೈಬರ್ ಶೀಲ್ಡ್ — ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ಅಂಡ್ ಇಂಜಿನಿಯರಿಂಗ್ ಮಿನಿ ಪ್ರಾಜೆಕ್ಟ್.",
+    footerText: "ಸೈಬರ್ ಶೀಲ್ಡ್ — ಕಂಪ್ಯೂಟರ್ ಸೈನ್ಸ್ ಅಂಡ್ ಇಂಜಿನಿಯರಿಂಗ್ ಸಮುದಾಯ ಯೋಜನೆ.",
     teamTitle: "ಪ್ರಾಜೆಕ್ಟ್ ತಂಡದ ಸದಸ್ಯರು",
     emergencyHelplineNumber: "1930",
     officialPortal: "https://cybercrime.gov.in"
@@ -93,12 +103,14 @@ export const translations = {
     statHelpline: "1930",
     statHelplineDesc: "राष्ट्रीय साइबर अपराध हेल्पलाइन (निःशुल्क 24x7)",
     goldenHourTitle: "गोल्डन ऑवर नियम",
-    goldenHourDesc: "वित्तीय धोखाधड़ी के 2 घंटे के भीतर 1930 पर शिकायत दर्ज करने पर पैसे रुकने की संभावना सबसे अधिक होती है।",
+    goldenHourBanner: "गोल्डन ऑवर: चोरी हुए धन को फ्रीज करने और वापस पाने की संभावनाओं को बेहतर बनाने के लिए तुरंत 1930 पर कॉल करके साइबर धोखाधड़ी की रिपोर्ट करें।",
+    goldenHourDesc: "गोल्डन ऑवर: चोरी हुए धन को फ्रीज करने और वापस पाने की संभावनाओं को बेहतर बनाने के लिए तुरंत 1930 पर कॉल करके साइबर धोखाधड़ी की रिपोर्ट करें। वसूली की गारंटी नहीं होती है, और दो घंटे बीत जाने के बाद भी धोखाधड़ी की रिपोर्ट अवश्य करनी चाहिए।",
+    aiDisclaimer: "शैक्षिक उद्देश्यों के लिए AI-जनित साइबर सुरक्षा जागरूकता सामग्री। आधिकारिक सरकारी स्रोतों से जानकारी सत्यापित करें।",
     categoriesTitle: "प्रमुख साइबर खतरे",
     studentsBadge: "छात्रों हेतु जोखिम",
     seniorsBadge: "वरिष्ठ नागरिकों हेतु जोखिम",
     allBadge: "सार्वजनिक जोखिम",
-    footerText: "CyberShield — कंप्यूटर साइंस इंजीनियरिंग मिनी प्रोजेक्ट.",
+    footerText: "CyberShield — कंप्यूटर साइंस इंजीनियरिंग सामुदायिक परियोजना।",
     teamTitle: "प्रोजेक्ट टीम सदस्य",
     emergencyHelplineNumber: "1930",
     officialPortal: "https://cybercrime.gov.in"

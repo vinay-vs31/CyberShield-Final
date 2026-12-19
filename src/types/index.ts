@@ -8,6 +8,8 @@ export interface ScamInfo {
   titleKn: string;
   titleHi: string;
   category: string;
+  categoryKn?: string;
+  categoryHi?: string;
   targetAudience: 'students' | 'seniors' | 'everyone';
   icon: string;
   severity: 'high' | 'critical' | 'medium';
@@ -25,8 +27,14 @@ export interface ScamInfo {
   preventionTipsHi: string[];
   realExample: {
     message: string;
+    messageKn?: string;
+    messageHi?: string;
     sender: string;
+    senderKn?: string;
+    senderHi?: string;
     explanation: string;
+    explanationKn?: string;
+    explanationHi?: string;
   };
 }
 
@@ -36,6 +44,8 @@ export interface QuizQuestion {
   questionKn: string;
   questionHi: string;
   scenario?: string;
+  scenarioKn?: string;
+  scenarioHi?: string;
   options: {
     id: string;
     text: string;
@@ -47,6 +57,8 @@ export interface QuizQuestion {
   explanationKn: string;
   explanationHi: string;
   category: string;
+  categoryKn?: string;
+  categoryHi?: string;
 }
 
 export interface AnalysisResult {
