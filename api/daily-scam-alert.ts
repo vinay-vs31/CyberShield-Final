@@ -1,5 +1,5 @@
 
-import { fetchDailyScamAlert } from '../server/dailyScamAlert';
+import { fetchDailyScamAlert } from '../server/dailyScamAlert.js';
 
 export default async function handler(req: any, res: any) {
   if (req.method !== 'GET') {
