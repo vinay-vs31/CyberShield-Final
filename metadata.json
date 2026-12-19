@@ -1,0 +1,6 @@
+{
+  "name": "CyberShield - Cyber Safety & Fraud Awareness",
+  "description": "Educational platform empowering students and senior citizens against online scams, UPI fraud, phishing, and digital threats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
